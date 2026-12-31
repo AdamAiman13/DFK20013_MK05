@@ -1,359 +1,133 @@
 <!DOCTYPE html>
-<!-- Student Name: muhammad hafizul haikal bin nordin | Registration No.: 18DIT26F1018 -->
-<html lang="en">
+<!-- 
+  Nama: MUHAMMAD ADAM AIMAN BIN HAIRUL NIZAM
+  No. Matrik: 18DIT26F1049
+  Kelas: DIT2F
+-->
+<html lang="ms">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>TechHub - Digital Solutions</title>
-
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical Work 1 - Tajuk Senario</title>
+  <!-- Bootstrap 5 CSS CDN -->
+  <link href="https://jsdelivr.net" rel="stylesheet">
+  <!-- CSS Luaran -->
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
-        <div class="container">
+  <!-- Navigasi Utama -->
+  <nav id="main-navbar" class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#hero-section">Nama Laman Web</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-menu" aria-controls="navbar-menu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbar-menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#hero-section">Utama</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about-section">Tentang</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services-section">Perkhidmatan</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact-section">Hubungi</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
-            <a class="navbar-brand fw-bold" href="#home">TechHub</a>
+  <!-- Bahagian Hero -->
+  <header id="hero-section" class="hero-banner text-center text-white d-flex align-items-center">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Tajuk Utama Senario Anda</h1>
+      <p class="lead mb-4">Penerangan ringkas mengenai laman web satu halaman responsif menggunakan Bootstrap 5.</p>
+      <a href="#services-section" class="btn btn-primary btn-lg">Ketahui Lebih Lanjut</a>
+    </div>
+  </header>
 
-            <button class="navbar-toggler" type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#mainNav">
-
-                <span class="navbar-toggler-icon"></span>
-            </button>
-
-            <div class="collapse navbar-collapse" id="mainNav">
-
-                <ul class="navbar-nav ms-auto">
-
-                    <li class="nav-item">
-                        <a class="nav-link active" href="#home">Home</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#services">Services</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#about">About</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#contact">Contact</a>
-                    </li>
-
-                </ul>
-            </div>
+  <!-- Bahagian Tentang -->
+  <section id="about-section" class="py-5 bg-light">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-12 col-lg-6">
+          <h2 class="section-title mb-3">Tentang Kami</h2>
+          <p>Masukkan maklumat pengenalan berdasarkan senario dalam kertas soalan Practical Work 1 anda di bahagian ini.</p>
         </div>
-    </nav>
-
-
-    <header id="home" class="hero-section text-center text-white">
-
-        <div class="container py-5">
-
-            <p class="text-uppercase fw-semibold">
-                Welcome to TechHub
-            </p>
-
-            <h1 class="display-5 fw-bold">
-                Smart Digital Solutions
-            </h1>
-
-            <p class="lead mx-auto hero-text">
-                Simple technology services to help students
-                learn, create and grow.
-            </p>
-
-            <a class="btn btn-light btn-lg mt-3" href="#services">
-                Explore Services
-            </a>
-
+        <div class="col-12 col-lg-6">
+          <div class="about-box p-4 rounded bg-white shadow-sm">
+            <h5 class="fw-bold">Maklumat Tambahan</h5>
+            <p class="mb-0">Susun atur dua lajur ini akan bertukar menjadi satu lajur secara automatik pada skrin kecil (responsif).</p>
+          </div>
         </div>
-    </header>
+      </div>
+    </div>
+  </section>
 
-
-    <main>
-
-        <section id="services" class="container py-5">
-
-            <div class="text-center mb-4">
-
-                <h2 class="section-title">Our Services</h2>
-
-                <p class="text-secondary">
-                    Explore the services we provide.
-                </p>
-
+  <!-- Bahagian Kandungan / Grid Responsif -->
+  <section id="services-section" class="py-5">
+    <div class="container">
+      <h2 class="section-title text-center mb-4">Bahagian Utama</h2>
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card feature-card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Item 1</h5>
+              <p class="card-text">Masukkan kandungan atau maklumat mengikut kehendak soalan tugasan anda di sini.</p>
             </div>
-
-            <div class="row g-4 text-center">
-                <div class="col-12 col-sm-6 col-lg-4">
-
-                    <article class="card service-card h-100">
-
-                        <div class="card-body p-4">
-
-                            <div class="service-icon">💻</div>
-
-                            <h3 class="h5 fw-bold">
-                                Web Design
-                            </h3>
-
-                            <p class="text-secondary mb-0">
-                                Clean and responsive website
-                                design for different devices.
-                            </p>
-
-                        </div>
-                    </article>
-                </div>
-
-
-                <div class="col-12 col-sm-6 col-lg-4">
-
-                    <article class="card service-card h-100">
-
-                        <div class="card-body p-4">
-
-                            <div class="service-icon">🛠️</div>
-
-                            <h3 class="h5 fw-bold">
-                                IT Support
-                            </h3>
-
-                            <p class="text-secondary mb-0">
-                                Basic troubleshooting and
-                                technical assistance.
-                            </p>
-
-                        </div>
-                    </article>
-                </div>
-
-
-                <div class="col-12 col-sm-6 col-lg-4">
-
-                    <article class="card service-card h-100">
-
-                        <div class="card-body p-4">
-
-                            <div class="service-icon">📚</div>
-
-                            <h3 class="h5 fw-bold">
-                                Digital Learning
-                            </h3>
-
-                            <p class="text-secondary mb-0">
-                                Learning resources to improve
-                                digital skills.
-                            </p>
-
-                        </div>
-                    </article>
-                </div>
-
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card feature-card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Item 2</h5>
+              <p class="card-text">Susun atur grid ini berubah secara responsif pada paparan telefon, tablet, dan komputer.</p>
             </div>
-        </section>
-
-
-        <section id="bahagian2" class="container py-5">
-
-            <div class="text-center mb-4">
-                <h2 class="section-title">Sistem Modul</h2>
-                <p class="text-secondary">Ringkasan empat komponen utama sistem.</p>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card feature-card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Item 3</h5>
+              <p class="card-text">Semua penggayaan tambahan diletakkan dalam fail css/style.css tanpa CSS sebaris.</p>
             </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-            <div class="row g-4 text-center">
-
-                <div class="col-12 col-sm-6 col-lg-3">
-                    <div class="card service-card h-100">
-                        <div class="card-body p-4">
-                            <h3 class="h5 fw-bold">Papan Pemuka</h3>
-                            <p class="text-secondary mb-0">
-                                Paparan utama dan ringkasan statistik sistem.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-12 col-sm-6 col-lg-3">
-                    <div class="card service-card h-100">
-                        <div class="card-body p-4">
-                            <h3 class="h5 fw-bold">Pendaftaran</h3>
-                            <p class="text-secondary mb-0">
-                                Borang dan pengurusan maklumat pengguna baharu.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-12 col-sm-6 col-lg-3">
-                    <div class="card service-card h-100">
-                        <div class="card-body p-4">
-                            <h3 class="h5 fw-bold">Maklum Balas</h3>
-                            <p class="text-secondary mb-0">
-                                Ruangan cadangan dan laporan daripada pengguna.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-12 col-sm-6 col-lg-3">
-                    <div class="card service-card h-100">
-                        <div class="card-body p-4">
-                            <h3 class="h5 fw-bold">Amaran Sistem</h3>
-                            <p class="text-secondary mb-0">
-                                Notifikasi penting dan status keselamatan semasa.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
+  <!-- Bahagian Hubungi -->
+  <section id="contact-section" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title text-center mb-4">Hubungi Kami</h2>
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-8 col-lg-6">
+          <form class="contact-form p-4 bg-white rounded shadow-sm">
+            <div class="mb-3">
+              <label for="user-name" class="form-label">Nama Penuh</label>
+              <input type="text" class="form-control" id="user-name" placeholder="Masukkan nama anda" required>
             </div>
-        </section>
-
-
-        <section id="about" class="about-section py-5">
-
-            <div class="container">
-
-                <div class="row align-items-center g-4">
-
-                    <div class="col-12 col-md-7">
-
-                        <h2 class="section-title">
-                            About TechHub
-                        </h2>
-
-                        <p>
-                            TechHub is a sample technology website
-                            created to demonstrate HTML, external
-                            CSS and Bootstrap 5.
-
-                            Its responsive layout adjusts to
-                            phones, tablets and desktop screens.
-                        </p>
-
-                    </div>
-
-
-                    <div class="col-12 col-md-5">
-
-                        <div class="info-panel p-4 rounded">
-
-                            <h3 class="h5 fw-bold">
-                                Why Choose Us?
-                            </h3>
-
-                            <ul class="mb-0">
-
-                                <li>Responsive design</li>
-
-                                <li>Simple navigation</li>
-
-                                <li>Useful digital services</li>
-
-                            </ul>
-
-                        </div>
-                    </div>
-
-                </div>
+            <div class="mb-3">
+              <label for="user-email" class="form-label">Alamat E-mel</label>
+              <input type="email" class="form-control" id="user-email" placeholder="nama@contoh.com" required>
             </div>
-        </section>
-
-        <section id="contact" class="container py-5">
-
-            <div class="text-center mb-4">
-
-                <h2 class="section-title">
-                    Contact Us
-                </h2>
-
-                <p class="text-secondary">
-                    Send us a message.
-                </p>
-
+            <div class="mb-3">
+              <label for="user-message" class="form-label">Mesej</label>
+              <textarea class="form-control" id="user-message" rows="3" placeholder="Tulis mesej anda"></textarea>
             </div>
+            <button type="submit" class="btn btn-primary w-100">Hantar</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <!-- Footer -->
+  <footer id="main-footer" class="bg-dark text-white text-center py-3">
+    <div class="container">
+      <p class="mb-0">&copy; 2027 MUHAMMAD ADAM AIMAN BIN HAIRUL NIZAM (18DIT26F1049 - DIT2F).</p>
+    </div>
+  </footer>
 
-            <div class="row justify-content-center">
-
-                <div class="col-12 col-md-8 col-lg-6">
-
-                    <form class="contact-form">
-
-                        <div class="mb-3">
-
-                            <label for="fullName" class="form-label">
-                                Full Name
-                            </label>
-
-                            <input type="text"
-                                class="form-control"
-                                id="fullName"
-                                placeholder="Enter your name">
-
-                        </div>
-
-
-                        <div class="mb-3">
-
-                            <label for="emailAddress" class="form-label">
-                                Email Address
-                            </label>
-
-                            <input type="email"
-                                class="form-control"
-                                id="emailAddress"
-                                placeholder="name@example.com">
-
-                        </div>
-
-
-                        <div class="mb-3">
-
-                            <label for="message" class="form-label">
-                                Message
-                            </label>
-
-                            <textarea class="form-control"
-                                id="message"
-                                rows="4"
-                                placeholder="Write your message"></textarea>
-
-                        </div>
-
-
-                        <button type="button"
-                            class="btn btn-primary w-100">
-                            Submit
-                        </button>
-
-                    </form>
-
-                </div>
-            </div>
-        </section>
-
-    </maiN>
-
-    <footer class="bg-dark text-white text-center py-3">
-
-        <p class="mb-0">
-            &copy; 2026 TechHub.
-            Created for Web Design Technology.
-        </p>
-
-    </footer>
-
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
+  <!-- Bootstrap 5 JS Bundle CDN -->
+  <script src="https://jsdelivr.net"></script>
 </body>
 </html>

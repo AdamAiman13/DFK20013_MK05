@@ -8,7 +8,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Practical Work 1 - Sistem Pengurusan Portal Pelajar</title>
+  <title>Practical Work 1 - Sistem Portal Pelajar</title>
   
   <!-- Bootstrap 5 CSS CDN -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -40,8 +40,8 @@
   <header id="hero-section" class="hero-banner text-center text-white d-flex align-items-center">
     <div class="container">
       <h1 class="display-4 fw-bold">Sistem Pengurusan &amp; Maklumat Pelajar</h1>
-      <p class="lead mb-4">Platform bersepadu untuk menguruskan pendaftaran kursus, semakan prestasi, maklum balas, dan notifikasi amaran sistem.</p>
-      <a href="#services-section" class="btn btn-primary btn-lg">Terokai Modul</a>
+      <p class="lead mb-4">Platform bersepadu untuk pemantauan statistik pelawat, pendaftaran akaun, maklum balas pengguna, dan amaran sistem.</p>
+      <a href="#services-section" class="btn btn-primary btn-lg">Lihat Modul Sistem</a>
     </div>
   </header>
 
@@ -50,13 +50,13 @@
     <div class="container">
       <div class="row align-items-center g-4">
         <div class="col-12 col-lg-6">
-          <h2 class="section-title mb-3">Tentang Sistem Ini</h2>
-          <p>Sistem Portal Pelajar ini dibangunkan bagi memudahkan urusan pentadbiran akademik serta penyampaian maklumat terkini secara pantas dan teratur kepada semua pengguna.</p>
+          <h2 class="section-title mb-3">Tentang Sistem</h2>
+          <p>Sistem Portal Pelajar dibangunkan untuk memudahkan pengurusan data harian, pendaftaran pengguna baharu, serta pemantauan status sistem secara masa nyata.</p>
         </div>
         <div class="col-12 col-lg-6">
           <div class="about-box p-4 rounded bg-white shadow-sm">
-            <h5 class="fw-bold">Akses Mudah &amp; Responsif</h5>
-            <p class="mb-0">Antara muka laman web ini direka bentuk untuk menyesuaikan paparan secara automatik pada skrin telefon pintar, tablet, dan komputer meja.</p>
+            <h5 class="fw-bold">Paparan Responsif</h5>
+            <p class="mb-0">Susun atur laman web ini direka bentuk untuk menyesuaikan paparan secara automatik pada skrin telefon pintar, tablet, dan desktop.</p>
           </div>
         </div>
       </div>
@@ -66,46 +66,38 @@
   <!-- Bahagian Modul (4 Kotak Berwarna Responsif) -->
   <section id="services-section" class="py-5">
     <div class="container">
-      <h2 class="section-title text-center mb-4">Modul Utama Sistem</h2>
+      <h2 class="section-title text-center mb-4">Modul Utama</h2>
       <div class="row g-4">
         
         <!-- Kotak 1: Papan Pemuka -->
         <div class="col-12 col-sm-6 col-lg-3">
-          <div class="card feature-card h-100 text-white bg-primary shadow-sm">
-            <div class="card-body">
-              <h5 class="card-title fw-bold">Papan Pemuka</h5>
-              <p class="card-text">Memaparkan ringkasan statistik semasa, jadual aktiviti harian, dan status terkini akaun pengguna.</p>
-            </div>
+          <div class="p-4 bg-primary text-white rounded shadow-sm h-100">
+            <h6 class="fw-bold">Papan Pemuka</h6>
+            <p class="small mb-0">Statistik Pelawat Harian</p>
           </div>
         </div>
 
         <!-- Kotak 2: Pendaftaran -->
         <div class="col-12 col-sm-6 col-lg-3">
-          <div class="card feature-card h-100 text-white bg-success shadow-sm">
-            <div class="card-body">
-              <h5 class="card-title fw-bold">Pendaftaran</h5>
-              <p class="card-text">Menguruskan proses pendaftaran pelajar baharu, pemilihan subjek, dan pengesahan maklumat peribadi.</p>
-            </div>
+          <div class="p-4 bg-success text-white rounded shadow-sm h-100">
+            <h6 class="fw-bold">Pendaftaran</h6>
+            <p class="small mb-0">Pengurusan Akaun Pengguna</p>
           </div>
         </div>
 
         <!-- Kotak 3: Maklum Balas -->
         <div class="col-12 col-sm-6 col-lg-3">
-          <div class="card feature-card h-100 text-dark bg-warning shadow-sm">
-            <div class="card-body">
-              <h5 class="card-title fw-bold">Maklum Balas</h5>
-              <p class="card-text">Saluran rasmi untuk menghantar aduan, cadangan penambahbaikan, dan pertanyaan kepada pihak pentadbir.</p>
-            </div>
+          <div class="p-4 bg-warning text-dark rounded shadow-sm h-100">
+            <h6 class="fw-bold">Maklum Balas</h6>
+            <p class="small mb-0">Aduan dan Cadangan Pengguna</p>
           </div>
         </div>
 
         <!-- Kotak 4: Amaran Sistem -->
         <div class="col-12 col-sm-6 col-lg-3">
-          <div class="card feature-card h-100 text-white bg-danger shadow-sm">
-            <div class="card-body">
-              <h5 class="card-title fw-bold">Amaran Sistem</h5>
-              <p class="card-text">Notifikasi penting berkaitan penyelenggaraan pelayan, ralat keselamatan, dan tarikh tutup penghantaran.</p>
-            </div>
+          <div class="p-4 bg-danger text-white rounded shadow-sm h-100">
+            <h6 class="fw-bold">Amaran Sistem</h6>
+            <p class="small mb-0">Notifikasi dan Keselamatan Sistem</p>
           </div>
         </div>
 
@@ -130,9 +122,9 @@
             </div>
             <div class="mb-3">
               <label for="user-message" class="form-label">Mesej</label>
-              <textarea class="form-control" id="user-message" rows="3" placeholder="Tulis pertanyaan atau mesej anda di sini"></textarea>
+              <textarea class="form-control" id="user-message" rows="3" placeholder="Tulis pertanyaan atau mesej anda"></textarea>
             </div>
-            <button type="submit" class="btn btn-primary w-100">Hantar Mesej</button>
+            <button type="submit" class="btn btn-primary w-100">Hantar</button>
           </form>
         </div>
       </div>

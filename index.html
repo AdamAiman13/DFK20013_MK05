@@ -8,10 +8,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Practical Work 1 - Tajuk Senario</title>
+  <title>Practical Work 1 - Sistem Pengurusan Portal Pelajar</title>
+  
   <!-- Bootstrap 5 CSS CDN -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-
+  
   <!-- CSS Luaran -->
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -20,7 +21,7 @@
   <!-- Navigasi Utama -->
   <nav id="main-navbar" class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
     <div class="container">
-      <a class="navbar-brand fw-bold" href="#hero-section">Nama Laman Web</a>
+      <a class="navbar-brand fw-bold" href="#hero-section">Sistem Portal Pelajar</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-menu" aria-controls="navbar-menu" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
@@ -28,7 +29,7 @@
         <ul class="navbar-nav ms-auto">
           <li class="nav-item"><a class="nav-link active" href="#hero-section">Utama</a></li>
           <li class="nav-item"><a class="nav-link" href="#about-section">Tentang</a></li>
-          <li class="nav-item"><a class="nav-link" href="#services-section">Perkhidmatan</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services-section">Modul</a></li>
           <li class="nav-item"><a class="nav-link" href="#contact-section">Hubungi</a></li>
         </ul>
       </div>
@@ -38,9 +39,9 @@
   <!-- Bahagian Hero -->
   <header id="hero-section" class="hero-banner text-center text-white d-flex align-items-center">
     <div class="container">
-      <h1 class="display-4 fw-bold">Tajuk Utama Senario Anda</h1>
-      <p class="lead mb-4">Penerangan ringkas mengenai laman web satu halaman responsif menggunakan Bootstrap 5.</p>
-      <a href="#services-section" class="btn btn-primary btn-lg">Ketahui Lebih Lanjut</a>
+      <h1 class="display-4 fw-bold">Sistem Pengurusan &amp; Maklumat Pelajar</h1>
+      <p class="lead mb-4">Platform bersepadu untuk menguruskan pendaftaran kursus, semakan prestasi, maklum balas, dan notifikasi amaran sistem.</p>
+      <a href="#services-section" class="btn btn-primary btn-lg">Terokai Modul</a>
     </div>
   </header>
 
@@ -49,48 +50,65 @@
     <div class="container">
       <div class="row align-items-center g-4">
         <div class="col-12 col-lg-6">
-          <h2 class="section-title mb-3">Tentang Kami</h2>
-          <p>Masukkan maklumat pengenalan berdasarkan senario dalam kertas soalan Practical Work 1 anda di bahagian ini.</p>
+          <h2 class="section-title mb-3">Tentang Sistem Ini</h2>
+          <p>Sistem Portal Pelajar ini dibangunkan bagi memudahkan urusan pentadbiran akademik serta penyampaian maklumat terkini secara pantas dan teratur kepada semua pengguna.</p>
         </div>
         <div class="col-12 col-lg-6">
           <div class="about-box p-4 rounded bg-white shadow-sm">
-            <h5 class="fw-bold">Maklumat Tambahan</h5>
-            <p class="mb-0">Susun atur dua lajur ini akan bertukar menjadi satu lajur secara automatik pada skrin kecil (responsif).</p>
+            <h5 class="fw-bold">Akses Mudah &amp; Responsif</h5>
+            <p class="mb-0">Antara muka laman web ini direka bentuk untuk menyesuaikan paparan secara automatik pada skrin telefon pintar, tablet, dan komputer meja.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Bahagian Kandungan / Grid Responsif -->
+  <!-- Bahagian Modul (4 Kotak Berwarna Responsif) -->
   <section id="services-section" class="py-5">
     <div class="container">
-      <h2 class="section-title text-center mb-4">Bahagian Utama</h2>
+      <h2 class="section-title text-center mb-4">Modul Utama Sistem</h2>
       <div class="row g-4">
-        <div class="col-12 col-md-6 col-lg-4">
-          <div class="card feature-card h-100 shadow-sm">
+        
+        <!-- Kotak 1: Papan Pemuka -->
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card feature-card h-100 text-white bg-primary shadow-sm">
             <div class="card-body">
-              <h5 class="card-title">Item 1</h5>
-              <p class="card-text">Masukkan kandungan atau maklumat mengikut kehendak soalan tugasan anda di sini.</p>
+              <h5 class="card-title fw-bold">Papan Pemuka</h5>
+              <p class="card-text">Memaparkan ringkasan statistik semasa, jadual aktiviti harian, dan status terkini akaun pengguna.</p>
             </div>
           </div>
         </div>
-        <div class="col-12 col-md-6 col-lg-4">
-          <div class="card feature-card h-100 shadow-sm">
+
+        <!-- Kotak 2: Pendaftaran -->
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card feature-card h-100 text-white bg-success shadow-sm">
             <div class="card-body">
-              <h5 class="card-title">Item 2</h5>
-              <p class="card-text">Susun atur grid ini berubah secara responsif pada paparan telefon, tablet, dan komputer.</p>
+              <h5 class="card-title fw-bold">Pendaftaran</h5>
+              <p class="card-text">Menguruskan proses pendaftaran pelajar baharu, pemilihan subjek, dan pengesahan maklumat peribadi.</p>
             </div>
           </div>
         </div>
-        <div class="col-12 col-md-6 col-lg-4">
-          <div class="card feature-card h-100 shadow-sm">
+
+        <!-- Kotak 3: Maklum Balas -->
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card feature-card h-100 text-dark bg-warning shadow-sm">
             <div class="card-body">
-              <h5 class="card-title">Item 3</h5>
-              <p class="card-text">Semua penggayaan tambahan diletakkan dalam fail css/style.css tanpa CSS sebaris.</p>
+              <h5 class="card-title fw-bold">Maklum Balas</h5>
+              <p class="card-text">Saluran rasmi untuk menghantar aduan, cadangan penambahbaikan, dan pertanyaan kepada pihak pentadbir.</p>
             </div>
           </div>
         </div>
+
+        <!-- Kotak 4: Amaran Sistem -->
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card feature-card h-100 text-white bg-danger shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title fw-bold">Amaran Sistem</h5>
+              <p class="card-text">Notifikasi penting berkaitan penyelenggaraan pelayan, ralat keselamatan, dan tarikh tutup penghantaran.</p>
+            </div>
+          </div>
+        </div>
+
       </div>
     </div>
   </section>
@@ -104,7 +122,7 @@
           <form class="contact-form p-4 bg-white rounded shadow-sm">
             <div class="mb-3">
               <label for="user-name" class="form-label">Nama Penuh</label>
-              <input type="text" class="form-control" id="user-name" placeholder="Masukkan nama anda" required>
+              <input type="text" class="form-control" id="user-name" placeholder="Masukkan nama penuh anda" required>
             </div>
             <div class="mb-3">
               <label for="user-email" class="form-label">Alamat E-mel</label>
@@ -112,9 +130,9 @@
             </div>
             <div class="mb-3">
               <label for="user-message" class="form-label">Mesej</label>
-              <textarea class="form-control" id="user-message" rows="3" placeholder="Tulis mesej anda"></textarea>
+              <textarea class="form-control" id="user-message" rows="3" placeholder="Tulis pertanyaan atau mesej anda di sini"></textarea>
             </div>
-            <button type="submit" class="btn btn-primary w-100">Hantar</button>
+            <button type="submit" class="btn btn-primary w-100">Hantar Mesej</button>
           </form>
         </div>
       </div>
@@ -129,7 +147,6 @@
   </footer>
 
   <!-- Bootstrap 5 JS Bundle CDN -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js
-"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
